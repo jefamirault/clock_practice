@@ -20,7 +20,7 @@ Rsyncs `index.html`, `scripts/`, and `styles/` (nothing else — no `.git`, `CLA
 
 Every deploy also ships a `deploy.json` stamp (UTC timestamp, short commit SHA, branch, dirty
 flag). It is public on purpose and is what https://status.jefamirault.com/ reads to report what
-is live here — see `~/devops/PATTERNS.md` § Deploy stamping.
+is live here — see `~/.claude/skills/launch/PATTERNS.md` § Deploy stamping.
 
 ## Configuration
 
