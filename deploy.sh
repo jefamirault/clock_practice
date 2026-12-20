@@ -38,3 +38,9 @@ rsync -avz --no-owner --no-group --delete \
   "${DEPLOY_USER}@${DEPLOY_HOST}:${DEPLOY_PATH}/"
 
 echo "Deployed."
+# The live site's address, so the terminal makes it clickable.
+if [[ -n "${SITE_URL:-}" ]]; then
+  echo "Done. → ${SITE_URL%/}/"
+else
+  echo "(Set SITE_URL in .env to print the link to the live site here.)"
+fi
